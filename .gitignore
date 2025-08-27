@@ -1,0 +1,54 @@
+# Build results
+bin/
+obj/
+*.dll
+*.pdb
+*.exe
+
+# Visual Studio files
+.vs/
+.vscode/
+*.user
+*.suo
+*.cache
+
+# Documentation and analysis files (excluding essential ones)
+*_analysis.md
+ANALYSIS.md
+Phase*.md
+Step_*.md
+*Handover*.md
+*Progress*.md
+*Validation*.md
+*EXECUTION*.md
+*Implementation*.md
+CompilationInstructions.md
+ProductionDeploymentGuide.md
+ProjectCompletionSummary.md
+FinalProjectHandover.md
+
+# Test data directories (we'll include only the essential input file)
+MBCNTR2053_Expected_Output/
+MBCNTR2503/
+LegacyModernizationPoC/
+CONTAINER_LIBRARY/
+Memory/
+agentic-project-management/
+
+# Temporary and generated files
+*.log
+*.tmp
+*.temp
+
+# Keep only essential output files in users/public (we'll add them selectively)
+users/public/*.4300
+users/public/*.txt
+users/public/*.suspect
+users/public/*.rectype
+users/public/*.total
+users/public/*.ncpjax
+users/public/*.asc
+users/public/*.asc.org
+users/public/*.cntr.grp
+users/public/*.se1
+users/public/*.e.txt
